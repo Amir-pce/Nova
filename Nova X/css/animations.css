@@ -1,0 +1,99 @@
+@keyframes productFloat {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -18px; }
+}
+
+@keyframes spin { to { rotate: 360deg; } }
+
+@keyframes scrollLine {
+  0% { transform: translateY(-100%); }
+  65%, 100% { transform: translateY(100%); }
+}
+
+@keyframes loaderPulse {
+  0%, 100% { transform: scale(.92); filter: drop-shadow(0 0 24px rgba(137,247,255,.5)); }
+  50% { transform: scale(1.08); filter: drop-shadow(0 0 64px rgba(137,247,255,.88)); }
+}
+
+@keyframes gradientFlow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes cardDrift {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -12px, 0); }
+}
+
+@keyframes rippleBurst {
+  from { transform: scale(0); opacity: .5; }
+  to { transform: scale(4); opacity: 0; }
+}
+
+.hero__title span:last-child { animation: gradientFlow 7s ease infinite; }
+.floating-card { animation: cardDrift 5.5s ease-in-out infinite; }
+.floating-card--ai { animation-delay: -2.2s; }
+.aurora { animation: auroraMorph 11s ease-in-out infinite alternate; }
+.aurora--two { animation-delay: -4s; }
+
+@keyframes auroraMorph {
+  from { transform: translate3d(0, 0, 0) scale(1); border-radius: 44% 56% 61% 39% / 48% 41% 59% 52%; }
+  to { transform: translate3d(34px, -22px, 0) scale(1.18); border-radius: 58% 42% 39% 61% / 38% 58% 42% 62%; }
+}
+
+.reveal-text {
+  opacity: 0;
+  transform: translateY(22px);
+  filter: blur(12px);
+  transition: opacity 900ms cubic-bezier(.2,.8,.2,1), transform 900ms cubic-bezier(.2,.8,.2,1), filter 900ms cubic-bezier(.2,.8,.2,1);
+}
+body.is-loaded .reveal-text {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+body.is-loaded .reveal-text:nth-child(2) { transition-delay: 120ms; }
+body.is-loaded .reveal-text:nth-child(3) { transition-delay: 220ms; }
+body.is-loaded .reveal-text:nth-child(4) { transition-delay: 320ms; }
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(42px) scale(.985);
+  filter: blur(18px);
+  transition: opacity 850ms cubic-bezier(.2,.8,.2,1), transform 850ms cubic-bezier(.2,.8,.2,1), filter 850ms cubic-bezier(.2,.8,.2,1);
+}
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+.ripple__circle {
+  position: absolute;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  background: rgba(255,255,255,.72);
+  pointer-events: none;
+  transform: scale(0);
+  animation: rippleBurst 620ms ease-out forwards;
+}
+
+.expandable.is-expanded { transform: translateY(-10px) scale(1.035); }
+.expandable.is-expanded p { color: var(--text); }
+
+.story-panel, .feature-card, .review-card, .comparison-card, .pricing-shell {
+  will-change: transform, opacity, filter;
+}
+.watch-render, .aurora, .orbit-ring, .floating-card { will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .001ms !important;
+  }
+  .mouse-spotlight, .cursor, .cursor-dot { display: none !important; }
+  [data-reveal], .reveal-text { opacity: 1 !important; transform: none !important; filter: none !important; }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">NOVA X mark</title>
+  <desc id="desc">A luminous abstract diamond mark for NOVA X.</desc>
+  <defs>
+    <linearGradient id="g" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89f7ff"/>
+      <stop offset="0.5" stop-color="#39a6ff"/>
+      <stop offset="1" stop-color="#9e6cff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="20" fill="#05060a"/>
+  <path d="M32 7 56 32 32 57 8 32 32 7Z" fill="none" stroke="url(#g)" stroke-width="3" filter="url(#glow)"/>
+  <path d="M22 43V21l20 22V21" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+</svg>

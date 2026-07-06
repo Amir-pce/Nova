@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NOVA X — The Future on Your Wrist. A cinematic premium product showcase for a fictional 2035 luxury AI smartwatch." />
+  <meta name="theme-color" content="#05060a" />
+  <title>NOVA X — The Future on Your Wrist</title>
+  <link rel="icon" href="icons/nova-mark.svg" type="image/svg+xml" />
+  <link rel="preload" href="css/main.css" as="style" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="loader" id="loader" aria-live="polite" aria-label="Loading NOVA X experience">
+    <div class="loader__orb" aria-hidden="true"></div>
+    <p>NOVA X</p>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="mouse-spotlight" id="mouse-spotlight" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand magnetic" href="#hero" aria-label="NOVA X home">
+        <img src="icons/nova-mark.svg" alt="" width="34" height="34" />
+        <span>NOVA X</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#story" class="nav-link">Story</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#technology" class="nav-link">Technology</a></li>
+        <li><a href="#specs" class="nav-link">Specs</a></li>
+        <li><a href="#pricing" class="nav-link">Reserve</a></li>
+      </ul>
+
+      <button class="theme-toggle magnetic" id="theme-toggle" aria-label="Toggle light and dark mode">
+        <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section" id="hero" data-section="hero" aria-labelledby="hero-title">
+      <canvas class="particle-canvas" id="particle-canvas" aria-hidden="true"></canvas>
+      <div class="aurora aurora--one" aria-hidden="true"></div>
+      <div class="aurora aurora--two" aria-hidden="true"></div>
+
+      <div class="hero__content container">
+        <p class="eyebrow reveal-text">Designed for 2035</p>
+        <h1 class="hero__title reveal-text" id="hero-title">
+          <span>NOVA X</span>
+          <span>The Future on Your Wrist</span>
+        </h1>
+        <p class="hero__copy reveal-text">Technology should feel invisible, intelligent, and beautiful. NOVA X transforms wearable computing into a calm companion that understands your body, context, and intention.</p>
+        <div class="hero__actions reveal-text">
+          <a class="button button--primary magnetic ripple" href="#pricing">Pre-Order Now</a>
+          <a class="button button--ghost magnetic" href="#story">Discover the Story</a>
+        </div>
+      </div>
+
+      <aside class="hero-product product-stage" id="product-viewer" aria-label="Interactive NOVA X product viewer">
+        <div class="floating-card floating-card--health" data-parallax="-0.08">
+          <span>Vitals</span><strong>99%</strong>
+        </div>
+        <div class="floating-card floating-card--ai" data-parallax="0.1">
+          <span>Neural AI</span><strong>Live</strong>
+        </div>
+        <div class="watch-render" aria-hidden="true">
+          <div class="watch-strap watch-strap--top"></div>
+          <div class="watch-body">
+            <div class="watch-glass">
+              <div class="watch-face">
+                <span class="watch-face__time">20:35</span>
+                <span class="watch-face__status">AI companion active</span>
+                <div class="watch-face__orb"></div>
+                <div class="watch-face__metric"><span>Pulse</span><strong>62</strong></div>
+              </div>
+            </div>
+            <div class="watch-crown"></div>
+          </div>
+          <div class="watch-strap watch-strap--bottom"></div>
+        </div>
+      </aside>
+
+      <a class="scroll-indicator" href="#story" aria-label="Scroll to story section">
+        <span></span>
+        <small>Scroll</small>
+      </a>
+    </section>
+
+    <section class="story section cinematic" id="story" data-section="story" aria-labelledby="story-title">
+      <div class="container sticky-grid">
+        <div class="sticky-copy" data-reveal>
+          <p class="eyebrow">Product story</p>
+          <h2 id="story-title">Wearable technology evolves into a life companion.</h2>
+          <p>NOVA X is not a screen strapped to your wrist. It is an ambient intelligence layer — reading signals, protecting health, projecting context, and disappearing when you do not need it.</p>
+        </div>
+        <div class="story-panels" aria-label="NOVA X evolution timeline">
+          <article class="story-panel glass-card" data-reveal>
+            <span class="panel-index">01</span>
+            <h3>Sense</h3>
+            <p>Quantum Health Sensors capture subtle bio-signals with medical-grade calm.</p>
+          </article>
+          <article class="story-panel glass-card" data-reveal>
+            <span class="panel-index">02</span>
+            <h3>Understand</h3>
+            <p>A Neural Assistant learns your rhythms, stress patterns, routines, and goals.</p>
+          </article>
+          <article class="story-panel glass-card" data-reveal>
+            <span class="panel-index">03</span>
+            <h3>Act</h3>
+            <p>Holographic guidance, emergency detection, and satellite connectivity keep you moving forward.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="overview section" id="overview" data-section="overview" aria-labelledby="overview-title">
+      <div class="container split-layout">
+        <div data-reveal>
+          <p class="eyebrow">Product overview</p>
+          <h2 id="overview-title">Precision sculpted from light, titanium, and intelligence.</h2>
+        </div>
+        <div class="overview-copy" data-reveal>
+          <p>A sapphire interface floats inside a monolithic titanium body. Adaptive Display technology shifts brightness, depth, and contrast around your environment — from boardroom daylight to midnight navigation.</p>
+        </div>
+      </div>
+      <div class="container metrics-row" data-reveal>
+        <div class="metric-card"><strong data-count="21">0</strong><span>day battery</span></div>
+        <div class="metric-card"><strong data-count="128">0</strong><span>bio channels</span></div>
+        <div class="metric-card"><strong data-count="4">0</strong><span>satellite bands</span></div>
+        <div class="metric-card"><strong data-count="100">0</strong><span>m water resistance</span></div>
+      </div>
+    </section>
+
+    <section class="features section" id="features" data-section="features" aria-labelledby="features-title">
+      <div class="container section-heading" data-reveal>
+        <p class="eyebrow">Futuristic features</p>
+        <h2 id="features-title">A complete intelligence system, miniaturized.</h2>
+        <p>Every interaction is deliberately quiet. Every sensor works continuously. Every surface responds like it is alive.</p>
+      </div>
+      <div class="container feature-grid">
+        <article class="feature-card glass-card expandable" tabindex="0" data-reveal><span>✦</span><h3>AI Personal Assistant</h3><p>Contextual planning, memory, and proactive recommendations without noise.</p></article>
+        <article class="feature-card glass-card expandable" tabindex="0" data-reveal><span>◌</span><h3>Holographic Projection</h3><p>Glanceable AR information surfaces above the display when needed.</p></article>
+        <article class="feature-card glass-card expandable" tabindex="0" data-reveal><span>❤</span><h3>Smart Health AI</h3><p>Blood pressure, ECG, glucose trends, emotion cues, stress, and sleep intelligence.</p></article>
+        <article class="feature-card glass-card expandable" tabindex="0" data-reveal><span>⌁</span><h3>Gesture Control</h3><p>Micro gestures and voice intelligence for frictionless interaction.</p></article>
+        <article class="feature-card glass-card expandable" tabindex="0" data-reveal><span>◎</span><h3>Satellite Connectivity</h3><p>Emergency detection and off-grid communication for travel and outdoor life.</p></article>
+        <article class="feature-card glass-card expandable" tabindex="0" data-reveal><span>◇</span><h3>Titanium + Sapphire</h3><p>Ultra-tough luxury materials with wireless charging and adaptive water resistance.</p></article>
+      </div>
+    </section>
+
+    <section class="technology section" id="technology" data-section="technology" aria-labelledby="technology-title">
+      <div class="container sticky-grid sticky-grid--reverse">
+        <div class="tech-orbit" data-reveal aria-hidden="true">
+          <div class="orbit-ring orbit-ring--one"></div>
+          <div class="orbit-ring orbit-ring--two"></div>
+          <div class="orbit-core">NX</div>
+          <span style="--i:0">AI Engine</span>
+          <span style="--i:1">Nano Display</span>
+          <span style="--i:2">Health Sensors</span>
+          <span style="--i:3">Satellite</span>
+        </div>
+        <div class="sticky-copy" data-reveal>
+          <p class="eyebrow">Technology</p>
+          <h2 id="technology-title">Six systems. One seamless experience.</h2>
+          <ul class="tech-list">
+            <li><strong>AI Engine</strong><span>Predictive intent modeling and adaptive routines.</span></li>
+            <li><strong>Quantum Health Sensors</strong><span>Multi-spectral continuous health monitoring.</span></li>
+            <li><strong>Neural Assistant</strong><span>Private, on-device decisions that respect attention.</span></li>
+            <li><strong>Future Battery</strong><span>Graphene cell architecture for weeks of endurance.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="lifestyle section" id="lifestyle" data-section="lifestyle" aria-labelledby="lifestyle-title">
+      <div class="container section-heading" data-reveal>
+        <p class="eyebrow">Lifestyle modes</p>
+        <h2 id="lifestyle-title">Adapts before you ask.</h2>
+      </div>
+      <div class="container lifestyle-strip" role="list">
+        <article class="lifestyle-card" role="listitem" data-reveal><h3>Business</h3><p>Silent briefing, schedule intelligence, and executive focus mode.</p></article>
+        <article class="lifestyle-card" role="listitem" data-reveal><h3>Fitness</h3><p>Bio-adaptive coaching with recovery and hydration guidance.</p></article>
+        <article class="lifestyle-card" role="listitem" data-reveal><h3>Travel</h3><p>Translation, navigation, satellite safety, and time-zone recovery.</p></article>
+        <article class="lifestyle-card" role="listitem" data-reveal><h3>Medical</h3><p>Continuous vitals and intelligent early-warning health insights.</p></article>
+        <article class="lifestyle-card" role="listitem" data-reveal><h3>Outdoor</h3><p>Altimeter, weather shifts, emergency routing, and terrain alerts.</p></article>
+        <article class="lifestyle-card" role="listitem" data-reveal><h3>Night Mode</h3><p>Low-light OLED depth, circadian sleep support, and quiet alarms.</p></article>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery" data-section="gallery" aria-labelledby="gallery-title">
+      <div class="container split-layout">
+        <div data-reveal>
+          <p class="eyebrow">Interactive gallery</p>
+          <h2 id="gallery-title">Explore the surfaces.</h2>
+        </div>
+        <p data-reveal>Hover or focus each frame to reveal macro details: titanium grain, sapphire edge light, sensor constellation, and adaptive display depth.</p>
+      </div>
+      <div class="container gallery-grid">
+        <button class="gallery-item" data-gallery="Titanium unibody" aria-label="View titanium unibody detail"><span>Titanium Unibody</span></button>
+        <button class="gallery-item" data-gallery="Sapphire glass" aria-label="View sapphire glass detail"><span>Sapphire Glass</span></button>
+        <button class="gallery-item" data-gallery="Bio sensor array" aria-label="View bio sensor array detail"><span>Bio Sensor Array</span></button>
+        <button class="gallery-item" data-gallery="Holographic display" aria-label="View holographic display detail"><span>Holographic Display</span></button>
+      </div>
+    </section>
+
+    <section class="specs section" id="specs" data-section="specs" aria-labelledby="specs-title">
+      <div class="container section-heading" data-reveal>
+        <p class="eyebrow">Specifications</p>
+        <h2 id="specs-title">Engineered beyond the expected.</h2>
+      </div>
+      <div class="container specs-table glass-card" data-reveal role="table" aria-label="NOVA X product specifications">
+        <div role="row"><strong role="cell">Display</strong><span role="cell">2.1” Nano OLED Adaptive Depth Display</span></div>
+        <div role="row"><strong role="cell">Battery</strong><span role="cell">21-day graphene cell, 72-hour performance mode</span></div>
+        <div role="row"><strong role="cell">Processor</strong><span role="cell">NOVA N1 Neural AI Engine</span></div>
+        <div role="row"><strong role="cell">Materials</strong><span role="cell">Aerospace titanium, sapphire glass, ceramic sensor back</span></div>
+        <div role="row"><strong role="cell">Sensors</strong><span role="cell">ECG, glucose trends, blood pressure, SpO₂, stress, sleep, emotion recognition</span></div>
+        <div role="row"><strong role="cell">Connectivity</strong><span role="cell">Mesh, ultra-wideband, satellite emergency, spatial voice</span></div>
+        <div role="row"><strong role="cell">Dimensions</strong><span role="cell">42 × 36 × 8.2 mm · 38 g</span></div>
+        <div role="row"><strong role="cell">Water Resistance</strong><span role="cell">100 m intelligent pressure sealing</span></div>
+        <div role="row"><strong role="cell">Charging</strong><span role="cell">Magnetic wireless resonance dock</span></div>
+      </div>
+    </section>
+
+    <section class="comparison section" id="comparison" data-section="comparison" aria-labelledby="comparison-title">
+      <div class="container section-heading" data-reveal>
+        <p class="eyebrow">Comparison</p>
+        <h2 id="comparison-title">Built for a category that does not exist yet.</h2>
+      </div>
+      <div class="container comparison-grid">
+        <article class="comparison-card glass-card" data-reveal><h3>Conventional Wearables</h3><ul><li>Notifications first</li><li>Short endurance</li><li>Surface-level wellness</li><li>Passive displays</li></ul></article>
+        <article class="comparison-card comparison-card--nova glass-card" data-reveal><h3>NOVA X</h3><ul><li>Intelligence first</li><li>21-day endurance</li><li>Continuous health AI</li><li>Adaptive holographic interface</li></ul></article>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews" data-section="reviews" aria-labelledby="reviews-title">
+      <div class="container section-heading" data-reveal>
+        <p class="eyebrow">Early access voices</p>
+        <h2 id="reviews-title">Quietly revolutionary.</h2>
+      </div>
+      <div class="container review-grid">
+        <figure class="review-card glass-card" data-reveal><blockquote>“It feels less like checking a device and more like being understood.”</blockquote><figcaption>— Mira Chen, Expedition Physician</figcaption></figure>
+        <figure class="review-card glass-card" data-reveal><blockquote>“The product language is impossibly minimal, but the intelligence underneath is immense.”</blockquote><figcaption>— Theo Voss, Industrial Designer</figcaption></figure>
+        <figure class="review-card glass-card" data-reveal><blockquote>“NOVA X makes wearable computing feel mature, calm, and inevitable.”</blockquote><figcaption>— Amara Sol, Venture Futurist</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="pricing section" id="pricing" data-section="pricing" aria-labelledby="pricing-title">
+      <div class="container pricing-shell glass-card" data-reveal>
+        <p class="eyebrow">Founder's release</p>
+        <h2 id="pricing-title">Reserve the first expression of 2035.</h2>
+        <p class="price">$2,800</p>
+        <ul class="pricing-list">
+          <li>NOVA X Titanium Case</li>
+          <li>Sapphire Resonance Dock</li>
+          <li>Lifetime Neural OS Founder Updates</li>
+          <li>Private concierge onboarding</li>
+        </ul>
+        <button class="button button--primary magnetic ripple" id="preorder-button">Pre-Order Now</button>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq" data-section="faq" aria-labelledby="faq-title">
+      <div class="container split-layout">
+        <div data-reveal>
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions, answered with clarity.</h2>
+        </div>
+        <div class="faq-list" data-reveal>
+          <details class="faq-item"><summary>Is NOVA X a real product?</summary><p>NOVA X is a fictional future product concept designed as a premium portfolio showcase.</p></details>
+          <details class="faq-item"><summary>Does the site use a framework?</summary><p>No. The experience is handcrafted with semantic HTML5, modern CSS3, and vanilla ES6 JavaScript.</p></details>
+          <details class="faq-item"><summary>Are health insights medical advice?</summary><p>This concept describes futuristic monitoring features for storytelling and is not medical advice.</p></details>
+          <details class="faq-item"><summary>How is accessibility considered?</summary><p>The page includes semantic structure, keyboard-accessible controls, focus states, ARIA labels, contrast-aware themes, and reduced-motion support.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" data-section="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Build the future with intention.</h2>
+          <p>For press, private previews, and investment inquiries, leave a signal. The interface will acknowledge your request instantly.</p>
+        </div>
+        <form class="contact-form glass-card" id="contact-form" data-reveal>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <button class="button button--primary magnetic ripple" type="submit">Send Signal</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="final-cta section" id="final" data-section="final" aria-labelledby="final-title">
+      <div class="container final-cta__content" data-reveal>
+        <p class="eyebrow">NOVA X</p>
+        <h2 id="final-title">The Future Doesn't Wait.</h2>
+        <p>Experience NOVA X.</p>
+        <a class="button button--primary magnetic ripple" href="#pricing">Pre-Order Now</a>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top magnetic" id="back-to-top" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
